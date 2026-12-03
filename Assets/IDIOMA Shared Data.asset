@@ -31,6 +31,38 @@ MonoBehaviour:
     m_Key: Salir
     m_Metadata:
       m_Items: []
+  - m_Id: 17495368740864
+    m_Key: SONIDO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18417306120192
+    m_Key: SENSIBILIDAD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18676841263104
+    m_Key: VOLVER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18734722658304
+    m_Key: APLICAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18904038322176
+    m_Key: OPCIONES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25625796358144
+    m_Key: SALIR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25923579359232
+    m_Key: TEXTO DE SALIR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25926800584704
+    m_Key: SI
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:
