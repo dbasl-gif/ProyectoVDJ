@@ -66,6 +66,18 @@ MonoBehaviour:
     m_Localized: YES
     m_Metadata:
       m_Items: []
+  - m_Id: 2165034114551808
+    m_Localized: GAME 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2165122987659264
+    m_Localized: GAME 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2165184178360320
+    m_Localized: GAME 3
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []
